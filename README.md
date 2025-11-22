@@ -1,0 +1,2 @@
+# javaprac
+To practive Java
